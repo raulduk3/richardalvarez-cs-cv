@@ -1,0 +1,194 @@
+%-------------------------
+% Resume in Latex
+% Author : Aras Gungore
+% Edits: Richard A. Alvarez
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{hyphenat}
+\usepackage{fontawesome5}
+\usepackage{iftex}
+\usepackage{fontspec}
+\usepackage{xspace} 
+\usepackage[left=0.5in,right=0.5in,top=0.4in,bottom=0.4in]{geometry}
+
+\setmainfont{Avenir Book}[BoldFont={Avenir Heavy}, ItalicFont={Avenir Book Oblique}]
+\frenchspacing 
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\hyphenpenalty=10000
+\renewcommand{\small}{\fontsize{9.4pt}{11.7pt}\selectfont}
+\setlength{\tabcolsep}{0in}
+\setlength{\footskip}{26pt}
+
+\titleformat{\section}{
+	\vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\xsmall}{\fontsize{8pt}{8pt}\selectfont}
+\newcommand{\normal}{\fontsize{16pt}{16pt}\selectfont}
+\newcommand{\titlef}{\fontsize{30pt}{32pt}\selectfont}
+
+\newcommand{\resumeItem}[1]{
+	\item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+	\vspace{-2pt}\item
+	\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+		\textbf{\small #1} & \small #2 \\
+		\textit{\small #3} & \textit{\small #4} \\
+	\end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubSubheading}[2]{
+	\vspace{-2pt}\item
+	\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+		\textit{\small#1} & \textit{\small #2} \\
+	\end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeEducationHeading}[6]{
+	\vspace{-2pt}\item
+	\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+		\textbf{#1} & \small #2 \\
+		\textit{\small#3} & \textit{\small #4} \\
+		\textit{\small#5} & \textit{\small #6} \\
+	\end{tabular*}\vspace{-5pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+	\vspace{-2pt}\item
+	\begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+		\small#1 & \small #2 \\
+	\end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeOrganizationHeading}[4]{
+	\vspace{-2pt}\item
+	\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+		\textbf{#1} & {\small #2} \\
+		\textit{\small#3}
+	\end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSmallOrganizationHeading}[4]{
+	\small{
+	\vspace{-2pt}\item
+	\begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+		\textbf{#1} & {\small #2} \\
+		\textit{\small#3} & \textit{\small #4} 
+	\end{tabular*}\vspace{-7pt}
+	}
+}
+\newcommand{\resumeCert}[2]{
+	\small{
+	\vspace{-2pt}
+	\item
+	\textbf{#1} {\textit{\small #2}}
+	}
+	\vspace{-4pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.25em,labelsep=0.3em,label={\raisebox{0.18ex}{\fontsize{6}{6}\selectfont$\circ$}}]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeParagraph}[1]{\item \small{#1}}
+\newcommand{\contactsep}{\hspace{0.8em}\raisebox{0.18ex}{\fontsize{5}{5}\selectfont$\circ$}\hspace{0.8em}}
+
+\newcommand{\contactline}{\footnotesize Chicago, IL\contactsep%
+	\href{mailto:rawalvarez731@gmail.com}{rawalvarez731@gmail.com}\contactsep%
+	\href{https://richardalvarez.info}{richardalvarez.info}\contactsep%
+	\href{https://github.com/raulduk3}{github.com/raulduk3}\contactsep%
+	\href{https://www.linkedin.com/in/richardalvarez-/}{linkedin.com/in/richardalvarez-}}
+
+\begin{document}
+
+%---------- HEADING ----------
+{\centering
+\textbf{\titlef Richard Álvarez}\par
+\vspace{4pt}
+{\small AI Engineer · Agent Platforms · LLMOps · Agent-Facing Data Services}\par
+\vspace{2pt}
+\contactline\par
+}
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{AI Solutions Engineer}{Sep 2025 -- Present}
+{Layer 7 Systems (Managed Service Provider) $|$ Independent Contractor}{Remote}
+\resumeItemListStart
+\resumeItem{Built and operate a stateful MCP (Model Context Protocol) service in TypeScript and Bun that connects Retell voice agents to Autotask and Dialpad for service desk intake, ticket actions, and technician routing in production.}
+\resumeItem{Engineered guardrails for agents in a multi-client environment: caller and company resolution, contact-safe ticket access, backend authorization gates, deterministic transfer eligibility, and human-in-the-loop fallback to prevent unsafe writes and cross-client data exposure.}
+\resumeItem{Owned releases and production support: Docker deployments through GitHub Actions CI/CD to staging and production; root-caused duplicate tickets, stale identity state, API drift, and retry and dead-letter queue failures.}
+\resumeItem{Built an authenticated React operations dashboard and expanded the regression suite to more than 3,600 tests covering authorization, validation, transfers, external API behavior, alerts, and failure recovery.}
+\resumeItem{Built a workflow-analysis pipeline that reviewed 60 recordings from 14 users and found 176 AI-assistable tasks, then delivered a Next.js and Neon PostgreSQL training platform (4 courses, 16 modules) for 34 trainees.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Freelance Software and AI Developer}{Oct 2024 -- Present}
+{Richard Álvarez $|$ Sole Proprietorship}{Chicago, IL}
+\resumeItemListStart
+\resumeItem{Design, deploy, and maintain client applications with Next.js, React, Node.js, PostgreSQL, Stripe, authentication, and object storage; scope, document, and support hosting and content workflows for two public sites.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Research and Personal Projects}{2022 -- Present}
+{Kenyon College IPHS (2022 -- 2024) and independent work}{Chicago, IL}
+\resumeItemListStart
+\resumeItem{\textbf{Atoll}, autonomous research agent swarm (Python, FastAPI, PostgreSQL) · \href{https://github.com/raulduk3/research-swarm}{github.com/raulduk3/research-swarm}: agents read new arXiv papers through tools and extract claims with quotes verified against the source text; every step is a replayable trace with token cost; a \$50 monthly budget enforces conserving and hard-stop states; pytest, mypy, ruff.}
+\resumeItem{\textbf{Vigil}, multi-model email triage agent (TypeScript, Bun, Hono, SQLite) · \href{https://github.com/raulduk3/vigil}{github.com/raulduk3/vigil}: routes work across 9 OpenAI, Anthropic, and Google models; small models classify and deterministic rules choose actions; AES-256-GCM encrypted keys, per-call token and cost logs, BM25 memory.}
+\resumeItem{\textbf{raspy}, guardrails and orchestration for coding agents (Python) · \href{https://github.com/raulduk3/raspy}{github.com/raulduk3/raspy}: plugins for Claude Code, Codex, and Pi with pre-execution command guards, specification checks, and worker agents in isolated Git worktrees.}
+\resumeItem{\textbf{Half-Time}, calibrated probability model (Python) · \href{https://github.com/raulduk3/half-time-draw-predictor}{github.com/raulduk3/half-time-draw-predictor}: market, Poisson, Dixon--Coles, and LSTM estimates; hash-verified frozen models; found and retracted an invalid backtest.}
+\resumeItem{\textbf{Undergraduate AI research}, IPHS: retrieval-augmented LLM film recommender (Digital Kenyon, 2024); unsupervised deep learning analysis of video editing with PySceneDetect (Digital Kenyon, 2023); LLM script generation with few-shot prompts; NLP sentiment analysis.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Kenyon College}{Aug 2020 -- May 2024}
+{B.A. in Film; Minor in History; Concentration in Integrated Program in Humane Studies (IPHS)}{Gambier, OH}
+\vspace{3pt}
+\resumeParagraph{\textbf{Courses:} Software Development, Data Structures and Programming Design, AI for the Humanities, Programming Humanity}
+\vspace{-4pt}
+\resumeParagraph{\textbf{Certifications:} DataCamp Python and Machine Learning tracks (2022 -- 2024); CompTIA IT Fundamentals ITF+ (2024)}
+\resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+\section{Technical Skills}
+\resumeSubHeadingListStart
+\small{\item{
+\textbf{Agent Systems:} MCP servers, tool calling, multi-agent orchestration, LangChain and LangGraph, RAG (embeddings, BM25, hybrid retrieval), structured outputs (Pydantic, Zod), context and memory design, human-in-the-loop approvals \\
+\textbf{Cloud and AI Platforms:} AWS (Bedrock, AgentCore, Lambda, ECS/Fargate, S3, IAM, CloudWatch, Glue, Athena), Terraform, Docker, Anthropic, OpenAI, and Gemini APIs, LLM gateways and model routing \\
+\textbf{LLMOps and Reliability:} CI/CD (GitHub Actions, GitLab CI), evals and LLM-as-judge, tracing, token and cost telemetry, guardrails, prompt-injection defense, prompt and model versioning, incident response \\
+\textbf{Languages and Data:} Python, TypeScript, SQL, FastAPI, pytest, Bun, Node.js, Hono, React, Next.js, PostgreSQL, SQLite FTS5, pandas, scikit-learn, XGBoost \\
+\textbf{AI-Assisted Development:} Claude Code, Codex CLI, GitHub Copilot, multi-agent and spec-driven coding workflows
+}}\par
+\resumeSubHeadingListEnd
+
+\end{document}
